@@ -3,7 +3,7 @@
 Follow the redbearlab  [getting started blend micro guide](http://redbearlab.com/getting-started-blendmicro/).
 
 **Shortcut**: 
-- install [Arduino IDE 1.0.5](http://arduino.cc/en/Main/Software)
+- install [Arduino IDE 1.0.5](http://arduino.cc/en/Main/OldSoftwareReleases)
 - manually patch the Arduino's main.cpp according to readbearlab [requirement step 6](http://redbearlab.com/getting-started-blendmicro/)
 
 
