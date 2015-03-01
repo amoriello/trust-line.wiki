@@ -7,7 +7,7 @@ The protocol itself uses a channel to communicate. Current source code contains 
 - bluetooth 4.0 (ble) using RedBearLab library _src/communication/ble.{h,cc}_
 - serial using Arduino library _src/communication/serial.{h,cc}_
 
-They both implements the protocol static interface, so that they can be used as a channel.
+They both implement the protocol static interface, so that they can be used as channel.
 
 You can either use ble channel or serial channel to communicate with the token.
 This behavior is statically defined by the presence or absence of _USE_SERIAL_COM_ define.
@@ -20,7 +20,7 @@ Two logging sinks exist behind the TLOG(...) macro-function _src/log.h_:
 
 You can statically define which one you want to use by the presence or absence of the _USE_LCD_LOGGER_ define.
 
-The lcd sink is useful when you communicate with the token using serial channel (see **Communication Channel**). Using both serial as log sink and communication channel will lead to bad communication and log behavior.
+The lcd sink is useful when you communicate with the token using serial channel (see **Communication Channel**). Using both serial as log sink and communication channel will lead to undefined communication and log behavior.
 
 
 ### Useful defines
