@@ -31,4 +31,4 @@ The lcd sink is useful when you communicate with the token using serial channel 
 
 
 ### Good to know
-With the correct combinaison of defines, it is possible to play with the protocol implementation and cryptographic stuff with a simple Arduino uno (but you won't have keyboard capacity).
+With the correct combinaison of defines, it is possible to play with the Token with a simple Arduino uno (but you won't have keyboard capacity).
