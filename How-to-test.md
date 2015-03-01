@@ -26,8 +26,8 @@ The lcd sink is useful when you communicate with the token using serial channel 
 ### Useful defines
 - USE_SERIAL_COM use serial channel instead of bluetooth
 - USE_LCD_LOGGER use LCD sink logger instead of serial one
-- TEST_RESET_ON_START computes new keys and consider as not paired at startup (for test purpose)
-- TEST_NO_KEYBOARD do not build with keyboard support (for test purpose)
+- TEST_RESET_ON_START computes new keys and consider Token unpaired at startup
+- TEST_NO_KEYBOARD do not build with keyboard support
 
 
 ### Good to know
