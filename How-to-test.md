@@ -1,7 +1,7 @@
 #How to test (debug / check)
 
 ### Communication Channels
-Token talks to the master (phone) using a protocol (see src/communication/protocol*)
+Token talks to the master (phone) using a protocol (see _src/communication/protocol_*)
 
 The protocol itself uses a channel to communicate. Current source code contains two different channels:
 - bluetooth 4.0 (ble) using RedBearLab library _src/communication/ble.{h,cc}_
