@@ -14,6 +14,6 @@ Then:
 The dependencies are cloned with the project (third_party directory)
 
 
-# Build env (ave-gcc, binutils, ave-libc, avrdude)
+# Build env (avr-gcc, binutils, avr-libc, avrdude)
 
 Refer to this [guide](https://github.com/ladislas/Bare-Arduino-Project/blob/master/INSTALL.md)
