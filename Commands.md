@@ -145,7 +145,7 @@ Identifier | Action            | Need to be Authenticated? | Description
 80 bytes: IV (16 bytes) followed by 4 blocks of 16 bytes (64 bytes).
 
 ```
-|                         cmd.arg                      |
+|                         resp.arg                     |
 |------------------------------------------------------|
 |    iv    |  block1  |  block2  |  block3  |  block4  |
 |0-------15|16---------------------------------------79| Offsets
