@@ -44,3 +44,20 @@ PassKey             | yes   | yes    | no  | no
 CRKey               | yes   | yes    | yes | no
 ComKey              | yes   | yes    | yes | no
 Encrypted passwords | no    | no     | yes | yes
+
+
+## Sender authentication and Anti-replay technique
+
+When the sender want to perform an authenticated command, it first, ask the token for a challenge (nonce).
+
+The token then generates a 64 bits random nonce (every random values are generated using Entropy Library), and send it to the App.
+
+Once the nonce received, the shared (during pairing) Challenge-Reponse Key (CRKey) is used to compute the following 32bit value: **SecuriytToken = HMAC_SHA256(CRKey, nonce | command)**.
+
+The security token is prepended to the command (the command used to calculate the security token).
+
+Upon reception of the Security Token + Command, the token performs the same computation with it's CRKey and saved nonce: **ValidSecuriytToken = HMAC_SHA256(CRKey, nonce | command)** 
+
+If SecurityToken sent by the App and ValidSecurityToken computed by the token matches, the command is authenticated.
+
+
