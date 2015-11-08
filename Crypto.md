@@ -31,7 +31,13 @@ This key is used to ensure that communication over Bluetooth is secure. For exam
 
 ## Password Generation and storage
 ### Password generation
-Password are generated on the token with entropy Library. They are encrypted on the token using the passwordKey. Then, the encrypted version is sent back to the app.
+Password are generated on the token with entropy Library using the full printable ASCII range, but these characters:
+
+```
+const uint8_t exclude[] = {'|', ' ', '\'', '\"', '`'};
+```
+
+They are encrypted on the token using the passwordKey. Encrypted version is sent back and stored by the app.
 
 ### Password storage
 No clear password are stored. Only encrypted passwords are stored, and synchronized across devices using iCloud.
@@ -59,5 +65,4 @@ The security token is prepended to the command (the command used to calculate th
 Upon reception of the Security Token + Command, the token performs the same computation with it's CRKey and saved nonce: **ValidSecuriytToken = HMAC_SHA256(CRKey, nonce | command)** 
 
 If SecurityToken sent by the App and ValidSecurityToken computed by the token matches, the command is authenticated.
-
 
