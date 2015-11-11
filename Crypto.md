@@ -54,7 +54,7 @@ Encrypted passwords | no    | no     | yes | yes
 
 ## Sender authentication and Anti-replay technique
 
-When the sender want to perform an authenticated command, it first, ask the token for a challenge (nonce).
+When the sender want to perform an authenticated command, it first, asks the token for a challenge (nonce).
 
 The token then generates a 64 bits random nonce (every random values are generated using Entropy Library), and send it to the App.
 
