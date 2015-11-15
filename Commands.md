@@ -71,7 +71,7 @@ BleSendCommand(security_token + command)
 
 -------
 
-# Commands
+# Supported Commands
 
 Identifier | Action            |  Description
 ---------- | ----------------- | -------------------------
