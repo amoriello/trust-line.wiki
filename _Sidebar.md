@@ -8,5 +8,6 @@
    - [Algorithms involved](https://github.com/amoriello/trust-line/wiki/Crypto#algorithms-involved)
    - [Entropy generation](https://sites.google.com/site/astudyofentropy/project-definition/timer-jitter-entropy-sources/entropy-library)
    - [Key management](https://github.com/amoriello/trust-line/wiki/Crypto#cryptographic-keys-generation-and-storage)
+   - [SecurityToken](https://github.com/amoriello/trust-line/wiki/Crypto#sender-authentication-and-anti-replay-technique)
  - Storage
    - [Where/What is stored?](https://github.com/amoriello/trust-line/wiki/Crypto#storage-recap)
