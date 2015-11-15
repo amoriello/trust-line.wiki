@@ -4,8 +4,8 @@
 Every command can expect a response from Trustline token
 
 Reponse layout looks like commnand layout:
-- Every command has a header with a specific id and arg_size
-- Some command have an optional argument which size is described in Reponse Header
+- A Response has a header with a specific id and arg_size
+- Some responses have an optional argument which size is described in Reponse Header
 
 ## Layout
 
