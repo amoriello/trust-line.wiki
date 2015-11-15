@@ -1,0 +1,12 @@
+###### [Trustline](https://github.com/amoriello/trust-line/wiki)
+ - Communication
+   - [Bluetooth stream protocol](https://github.com/amoriello/trust-line/wiki/Bluetooth-Communication-Protocol)
+ - Command / Response Protocol
+   - [Available commands](https://github.com/amoriello/trust-line/wiki/Commands)
+   - [Response](https://github.com/amoriello/trust-line/wiki/Response)
+ - Crypto
+   - [Algorithms involved](https://github.com/amoriello/trust-line/wiki/Crypto#algorithms-involved)
+   - [Entropy generation](https://sites.google.com/site/astudyofentropy/project-definition/timer-jitter-entropy-sources/entropy-library)
+   - [Key management](https://github.com/amoriello/trust-line/wiki/Crypto#cryptographic-keys-generation-and-storage)
+ - Storage
+   - [Where/What is stored?](https://github.com/amoriello/trust-line/wiki/Crypto#storage-recap)
