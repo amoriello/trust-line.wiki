@@ -1,4 +1,4 @@
-# Ble Protocol
+# Bluetooth Protocol
 ## Communication stream
 Embeded Bluetooth 4.0 Chip (nRF8001) has a 15 bytes stack, so you can't send / read more than 15 bytes at a time.
 
