@@ -11,5 +11,5 @@
    - [SecurityToken](https://github.com/amoriello/trust-line/wiki/Crypto#sender-authentication-and-anti-replay-technique)
  - Storage
    - [Where/What is stored?](https://github.com/amoriello/trust-line/wiki/Crypto#storage-recap)
-- Build
+ - Build
    - [How to build](https://github.com/amoriello/trust-line/wiki/How-to-build)
