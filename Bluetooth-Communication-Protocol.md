@@ -8,6 +8,7 @@ Trustline and Trustline-app communicate using a custom length-based protocol to 
 
 It's an easy protocol for easy tasks. Everyone is aware, at any time, of the remaining bytes it needs to read.
 
+Actual configuration:
 13 Bytes per burst, and the ack byte **does not count** in the send / receive counter.
 
 ### Protocol logic
