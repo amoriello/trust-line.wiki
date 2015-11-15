@@ -2,7 +2,7 @@
 
 Trustline token expect commands.
 
-Command are sent by Trustline app via bluetooth, according to the protocol described here.
+Command are sent by Trustline app via bluetooth, according to the protocol described [here](https://github.com/amoriello/trust-line/wiki/Bluetooth-Communication-Protocol).
 
 - Every command has a header with a specific id and arg_size
 - Some command have an optional argument which size is described in Command Header
