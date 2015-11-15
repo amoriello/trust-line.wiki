@@ -1,7 +1,3 @@
-Doc : Work in progress
-
------
-
 # Cryptographic design
 ## Algorithms involved
 - AES128 in Cipher Block Chaining mode
