@@ -1,7 +1,7 @@
 ###### [Trustline](https://github.com/amoriello/trust-line/wiki)
  - Communication
    - [Bluetooth stream protocol](https://github.com/amoriello/trust-line/wiki/Bluetooth-Communication-Protocol)
- - Command / Response Protocol
+ - Command / Response
    - [Available commands](https://github.com/amoriello/trust-line/wiki/Commands)
    - [Response](https://github.com/amoriello/trust-line/wiki/Response)
  - Crypto
