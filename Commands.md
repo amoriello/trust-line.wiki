@@ -1,7 +1,3 @@
-Doc : Work in progress
-
---------
-
 # Command
 
 Trustline token expect commands.
