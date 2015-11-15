@@ -77,17 +77,17 @@ BleSendCommand(security_token + command)
 
 # Commands
 
-Identifier | Action            | Need to be Authenticated? | Description
----------- | ----------------- | ------------------------- |-------------
-0          | Pair              | Only after being paired   |
-1          | CreateChallenge   | No                        |
-2          | Reset             | Only after being paired   |
-3          | Create a password | Yes                       |
-4          | TypePassword      | Yes                       |
-5          | ReturnPassword    | Yes                       |
-6          | LockComputer      | Yes                       |
-7          | TypeString        | Yes                       |
-8          | ResetKey          | Only after being paired   |
+Identifier | Action            |  Description
+---------- | ----------------- | -------------------------
+0          | Pair              | Pair with a new token
+1          | CreateChallenge   | Ask for a random nonce
+2          | Reset             | Reset keys and pairing state
+3          | Create a password | Create a new password
+4          | TypePassword      | Type a password (using encrypted version)
+5          | ReturnPassword    | Returns a password
+6          | LockComputer      | Simulates a Win+L
+7          | TypeString        | Types the provided string
+8          | ResetKey          | Reset keys with specific one (from QRcode)
 
 
 In the following description, when no response layout is described, you should always expect a minimal response with an id and and arg_size set to 0.
