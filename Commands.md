@@ -2,7 +2,18 @@ Doc : Work in progress
 
 --------
 
-# Command layout
+# Command
+
+Trustline token expect commands.
+
+Command are sent by Trustline app via bluetooth, according to the protocol described here.
+
+- Every command has a header with a specific id and arg_size
+- Some command have an optional argument which size is described in Command Header
+
+Commands are always prefixed by a security token. In some condition, the security token could be filled with zeros.
+
+## layout
 
 ```
 struct SecurityToken {
@@ -22,7 +33,7 @@ struct Command {
 |---------------------------------------------------------------------|
 | Security Token  |                      Command                      | High level picture
 |---------------------------------------------------------------------|
-| Security Token  |          Command.hdr          | Command.arg       | C/C++ structure access
+| Security Token  |          Command.hdr          |   Command.arg     | C/C++ structure access
 |---------------------------------------------------------------------|
 | Security Token  |      id       |    arg_size   |      arg          |
 |-----------------|---------------|---------------|-------------------|
@@ -62,32 +73,7 @@ BleSendCommand(security_token + command)
 |-----------------------------------------------------|
 ```
 
-# Response layout
-
-```
-struct Response {
-  struct Header {
-    uint8_t id;
-    uint8_t arg_size;
-  };
-
-  Header  hdr;
-  uint8_t arg[100];
-};
-
-
-|---------------------------------------------------|
-|                      Reponse                      | High level picture
-|---------------------------------------------------|
-|          Response.Hdr         |   Response.arg    | C/C++ structure access
-|---------------------------------------------------|
-|      id       |    arg_size   |      arg          |
-|---------------|---------------|-------------------|
-|     1 byte    |    1 byte     | up to 100  bytes  | payload size info
-|---------------------------------------------------|
-|      0        |     1         |2               101| Offsets
-|---------------------------------------------------|
-```
+-------
 
 # Commands
 
@@ -106,23 +92,64 @@ Identifier | Action            | Need to be Authenticated? | Description
 ------
 
 ### Pair
+When a token is not paired, this command will generate and permanently store
+the three keys used by Trustline.
+
+Note that this command only works once. Sending pair command to an
+already paired token will issue a response error with specific error code
+
 ##### info
-##### Argument Layout
+- id : 0
+- arg_size : 0
+- need to be authenticated? : No. Command not available after first pair
+
 ##### Response argument layout
+The reponse will contain the key material used by Trusline token to encrypt data.
+
+
+```
+|                         resp.arg                     |
+|------------------------------------------------------|
+|    Passkey      |      CRKey      |  ComKey          |
+|0--------------15|16-------------31|32--------------47| Offsets
+```
 
 ------
 
 ### CreateChallenge
+Ask the Trustline token to generate a nonce.
+
+This nonce will be used by Trustline app to compute a security token and avoid
+replay attacks
+
 ##### info
-##### Argument Layout
+- id : 1
+- arg_size : 0
+- need to be authenticated? : No
+
 ##### Response argument layout
+Contains the 64 bits random value used to compute security token.
+
+```
+|                         resp.arg                     |
+|------------------------------------------------------|
+|                          Nonce                       |
+|0---------------------------------------------------63| Offsets
+```
+
 
 ------
 
 ### Reset
+Will factory reset Trustline-token.
+
+- Secrets keys will be erased and replaced by new ones.
+- Token status will be unpaired, so it can accept a Pair command
+
 ##### info
-##### Argument Layout
-##### Response argument layout
+- id : 0
+- arg_size : 0
+- need to be authenticated? : only if token is paired
 
 ------
 
