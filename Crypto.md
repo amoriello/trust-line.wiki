@@ -25,19 +25,6 @@ This key is used to resolve the cryptographic challenge to authenticate the send
 ### The communicationKey (comKey)
 This key is used to ensure that communication over Bluetooth is secure. For example, when you want to copy to clipboard or print your password to the screen, the encrypted password is sent to the token, decrypted using passwordKey, and re-encrypted using the CommunicationKey before being sent back to the Phone, over bluetooth.
 
-## Password Generation and storage
-### Password generation
-Password are generated on the token with entropy Library using the full printable ASCII range, but these characters:
-
-```
-const uint8_t exclude[] = {'|', ' ', '\'', '\"', '`'};
-```
-
-They are encrypted on the token using the passwordKey. Encrypted version is sent back to - and stored by - the app.
-
-### Password storage
-No clear password are stored. Only encrypted passwords are stored, and synchronized across devices using iCloud.
-
 ## Storage recap
 
 Data/Storage Loc    | Token | QRcode | App | iCloud
@@ -45,7 +32,6 @@ Data/Storage Loc    | Token | QRcode | App | iCloud
 PassKey             | yes   | yes    | no  | no
 CRKey               | yes   | yes    | yes | no
 ComKey              | yes   | yes    | yes | no
-Encrypted passwords | no    | no     | yes | yes
 
 
 ## Sender authentication and Anti-replay technique
