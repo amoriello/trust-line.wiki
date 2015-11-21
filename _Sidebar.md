@@ -4,7 +4,7 @@
    - [Response](https://github.com/amoriello/trust-line/wiki/Response)
  - Crypto
    - [Algorithms involved](https://github.com/amoriello/trust-line/wiki/Crypto#algorithms-involved)
-   - [Entropy generation](https://sites.google.com/site/astudyofentropy/project-definition/timer-jitter-entropy-sources/entropy-library)
+   - [Entropy generation](https://github.com/amoriello/trust-line/wiki/Entropy)
    - [Passwords](https://github.com/amoriello/trust-line/wiki/Passwords)
    - [Key management](https://github.com/amoriello/trust-line/wiki/Crypto#cryptographic-keys-generation-and-storage)
    - [SecurityToken](https://github.com/amoriello/trust-line/wiki/Crypto#sender-authentication-and-anti-replay-technique)
