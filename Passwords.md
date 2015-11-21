@@ -1,7 +1,7 @@
 
 ## Password Generation and storage
 ### Password generation
-Password are generated on the token with entropy Library using the full [printable ASCII range](https://en.wikipedia.org/wiki/ASCII) (0x20 up to 0x7E), but these characters: (you know, [reasons...](https://twitter.com/qwzybug/status/544568638443757568)) 
+Password are generated on the Trustline-Token with Entropy Library (see [Entropy Wiki section](https://github.com/amoriello/trust-line/wiki/Entropy) using the full [printable ASCII range](https://en.wikipedia.org/wiki/ASCII) (0x20 up to 0x7E), but these characters: (you know, [reasons...](https://twitter.com/qwzybug/status/544568638443757568))
 
 ```
 const uint8_t exclude[] = {'|', ' ', '\'', '\"', '`'};
