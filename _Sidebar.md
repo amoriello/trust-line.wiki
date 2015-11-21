@@ -6,7 +6,6 @@
    - [Design](https://github.com/amoriello/trust-line/wiki/Crypto)
    - [Entropy generation](https://github.com/amoriello/trust-line/wiki/Entropy)
    - [Passwords](https://github.com/amoriello/trust-line/wiki/Passwords)
-technique)
  - Storage
    - [Where/What is stored?](https://github.com/amoriello/trust-line/wiki/Crypto#storage-recap)
  - Communication
